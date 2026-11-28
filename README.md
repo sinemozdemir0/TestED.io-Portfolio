@@ -77,3 +77,32 @@ repository to protect the project's intellectual property.
 
 This repository serves as a professional portfolio
 showcasing the project and my technical contributions.
+
+## Application Screenshots
+
+### Management Panels
+
+<table>
+  <tr>
+    <td align="center"><b>Teacher Panel</b></td>
+    <td align="center"><b>Coach Panel</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/ogretmen_paneli.jpeg" width="400"></td>
+    <td><img src="assets/koc_paneli.jpeg" width="400"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Parent Panel</b></td>
+    <td align="center"><b>Classroom Garden</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/veli_paneli.jpeg" width="400"></td>
+    <td><img src="assets/sinif_bahcesi.jpeg" width="400"></td>
+  </tr>
+</table>
+
+### AI-Powered Student Analysis
+
+<p align="center">
+  <img src="assets/yapay_zeka_analiz.jpeg" width="600">
+</p>
